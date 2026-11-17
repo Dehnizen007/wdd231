@@ -7,7 +7,6 @@ if (currentYear) {
 
 if (lastModified) {
     const modifiedDate = new Date(document.lastModified);
-    lastModified.dateTime = modifiedDate.toISOString();
     lastModified.textContent = new Intl.DateTimeFormat("en", {
         dateStyle: "long",
     }).format(modifiedDate);
