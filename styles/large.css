@@ -3,8 +3,8 @@
         min-height: 84px;
     }
 
-    .menu-toggle {
-        display: none !important;
+    body.has-menu .menu-toggle {
+        display: none;
     }
 
     .site-nav,

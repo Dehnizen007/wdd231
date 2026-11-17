@@ -12,8 +12,8 @@
         font-size: 1.18rem;
     }
 
-    .menu-toggle {
-        display: none !important;
+    body.has-menu .menu-toggle {
+        display: none;
     }
 
     .site-nav,
