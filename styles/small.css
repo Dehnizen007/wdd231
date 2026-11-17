@@ -1,15 +1,15 @@
 :root {
     color-scheme: light;
-    --ink: #202020;
-    --muted: #4a4a4a;
-    --navy: #202020;
-    --navy-light: #292929;
-    --teal: #555555;
-    --mint: #e5e5e5;
-    --paper: #ffffff;
+    --ink: #1b2b34;
+    --muted: #52636a;
+    --navy: #102a43;
+    --navy-light: #183b56;
+    --teal: #137c78;
+    --mint: #d7f0e9;
+    --paper: #f7fbfa;
     --white: #ffffff;
-    --line: #bdbdbd;
-    --gold: #bdbdbd;
+    --line: #c8d8d5;
+    --gold: #d8a447;
     font-family: "DM Sans", sans-serif;
     font-synthesis: none;
     text-rendering: optimizeLegibility;
@@ -190,7 +190,7 @@ h2 {
 
 .panel-content {
     padding: 0.65rem 1.15rem 1rem;
-    background: #d7d7d7;
+    background: var(--mint);
 }
 
 .panel-content p {
@@ -209,7 +209,7 @@ h2 {
     gap: 0.55rem;
     margin: 0;
     padding: 1rem;
-    background: #d7d7d7;
+    background: var(--mint);
 }
 
 .portrait img {
@@ -287,15 +287,15 @@ h2 {
 }
 
 .course-card.is-completed {
-    border-color: #bdbdbd;
+    border-color: var(--line);
     border-left-color: var(--teal);
-    background: #eeeeee;
+    background: #e8f4f1;
 }
 
 .course-card.is-progress {
-    border-color: #bdbdbd;
+    border-color: var(--line);
     border-left-color: var(--gold);
-    background: #e5e5e5;
+    background: #fff5df;
 }
 
 .course-card h3 {
@@ -333,7 +333,7 @@ h2 {
     gap: 0.45rem;
     padding: 1.5rem 1rem;
     color: var(--ink);
-    background: #d7d7d7;
+    background: var(--mint);
     text-align: center;
 }
 
