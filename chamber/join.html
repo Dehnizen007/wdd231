@@ -100,8 +100,9 @@
                         Form submission timestamp
                         <input type="hidden" name="timestamp" id="timestamp">
                     </label>
+                    <label class="visually-hidden" for="membership-submit">Send membership application</label>
                     <div class="submit-control">
-                        <input class="join-submit" type="submit" value="Send membership application">
+                        <input class="join-submit" id="membership-submit" type="submit" value="Send membership application">
                         <span class="submit-spinner" aria-hidden="true"></span>
                         <span class="visually-hidden submit-status" aria-live="polite"></span>
                     </div>
@@ -138,7 +139,7 @@
 
         <dialog class="membership-dialog" id="np-benefits" aria-labelledby="np-dialog-title">
             <div class="dialog-content">
-                <form method="dialog"><button class="dialog-close" aria-label="Close NP Membership benefits">Close</button></form>
+                <button class="dialog-close" type="button" aria-label="Close NP Membership benefits">Close</button>
                 <p class="eyebrow">No fee</p>
                 <h2 id="np-dialog-title">NP Membership benefits</h2>
                 <p>Designed for nonprofit organizations building a stronger community.</p>
@@ -151,7 +152,7 @@
         </dialog>
         <dialog class="membership-dialog" id="bronze-benefits" aria-labelledby="bronze-dialog-title">
             <div class="dialog-content">
-                <form method="dialog"><button class="dialog-close" aria-label="Close Bronze Membership benefits">Close</button></form>
+                <button class="dialog-close" type="button" aria-label="Close Bronze Membership benefits">Close</button>
                 <p class="eyebrow">Entry-level annual dues</p>
                 <h2 id="bronze-dialog-title">Bronze Membership benefits</h2>
                 <p>Get connected and build a strong foundation for your organization.</p>
@@ -164,7 +165,7 @@
         </dialog>
         <dialog class="membership-dialog" id="silver-benefits" aria-labelledby="silver-dialog-title">
             <div class="dialog-content">
-                <form method="dialog"><button class="dialog-close" aria-label="Close Silver Membership benefits">Close</button></form>
+                <button class="dialog-close" type="button" aria-label="Close Silver Membership benefits">Close</button>
                 <p class="eyebrow">Mid-tier annual dues</p>
                 <h2 id="silver-dialog-title">Silver Membership benefits</h2>
                 <p>Grow your visibility and get more ways to connect with local customers.</p>
@@ -178,7 +179,7 @@
         </dialog>
         <dialog class="membership-dialog" id="gold-benefits" aria-labelledby="gold-dialog-title">
             <div class="dialog-content">
-                <form method="dialog"><button class="dialog-close" aria-label="Close Gold Membership benefits">Close</button></form>
+                <button class="dialog-close" type="button" aria-label="Close Gold Membership benefits">Close</button>
                 <p class="eyebrow">Premium annual dues</p>
                 <h2 id="gold-dialog-title">Gold Membership benefits</h2>
                 <p>Make the most of your membership with premium promotion and access.</p>
