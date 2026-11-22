@@ -768,22 +768,60 @@ h1 {
     outline-offset: 2px;
 }
 
-.join-submit {
+.submit-control {
+    position: relative;
+}
+
+.join-form input.join-submit {
+    width: 100%;
     min-height: 50px;
     padding: 0.75rem 1rem;
     border: 0;
     border-radius: 0.25rem;
     color: var(--white);
-    background: var(--forest);
+    background: #000;
     font: inherit;
     font-weight: 750;
     cursor: pointer;
 }
 
-.join-submit:hover,
-.join-submit:focus-visible {
-    color: var(--forest);
-    background: var(--gold);
+.join-form input.join-submit:hover,
+.join-form input.join-submit:focus-visible {
+    color: var(--white);
+    background: #000;
+}
+
+.join-form input.join-submit:disabled {
+    cursor: wait;
+}
+
+.submit-spinner {
+    position: absolute;
+    top: 50%;
+    right: 1rem;
+    display: none;
+    width: 1.15rem;
+    height: 1.15rem;
+    border: 2px solid rgb(255 255 255 / 40%);
+    border-top-color: var(--white);
+    border-radius: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.submit-control.is-loading .join-submit {
+    padding-right: 3rem;
+}
+
+.submit-control.is-loading .submit-spinner {
+    display: block;
+    animation: submit-spin 700ms linear infinite;
+}
+
+@keyframes submit-spin {
+    to {
+        transform: translateY(-50%) rotate(360deg);
+    }
 }
 
 .join-submit:focus-visible,
@@ -983,6 +1021,10 @@ h1 {
 
     .membership-card {
         opacity: 1;
+        animation: none;
+    }
+
+    .submit-control.is-loading .submit-spinner {
         animation: none;
     }
 }

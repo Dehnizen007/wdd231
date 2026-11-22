@@ -100,7 +100,11 @@
                         Form submission timestamp
                         <input type="hidden" name="timestamp" id="timestamp">
                     </label>
-                    <input class="join-submit" type="submit" value="Send membership application">
+                    <div class="submit-control">
+                        <input class="join-submit" type="submit" value="Send membership application">
+                        <span class="submit-spinner" aria-hidden="true"></span>
+                        <span class="visually-hidden submit-status" aria-live="polite"></span>
+                    </div>
                 </form>
             </section>
 
