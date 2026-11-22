@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Join the Benin City Chamber of Commerce and connect with a growing community of local businesses.">
+    <meta name="author" content="Dennison Ehidiamhen Iyere">
+    <meta name="theme-color" content="#202020">
+    <meta property="og:title" content="Join the Chamber | Benin City Chamber of Commerce">
+    <meta property="og:description" content="Choose a membership level and join the Benin City Chamber of Commerce.">
+    <meta property="og:image" content="https://dehnizen007.github.io/wdd231/chamber/images/social-card.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="https://dehnizen007.github.io/wdd231/chamber/join.html">
+    <meta property="og:type" content="website">
+    <title>Join the Chamber | Benin City Chamber of Commerce</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/reset.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/join.js" defer></script>
+    <script src="scripts/footer.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Benin City Chamber of Commerce home">
+            <img src="images/chamber-logo.svg" alt="" width="56" height="56">
+            <span class="brand-name">Benin City <span>Chamber of Commerce</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+            <span class="menu-icon" aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="discover.html">Discover</a></li>
+                <li><a href="directory.html">Directory</a></li>
+                <li><a href="join.html" aria-current="page">Join</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-content" id="main-content">
+        <section class="page-intro" aria-labelledby="page-title">
+            <p class="eyebrow">Grow with us</p>
+            <h1 id="page-title">Become a member</h1>
+            <p>Build connections, find new opportunities, and help local business thrive. Choose a membership level and tell us about your organization.</p>
+        </section>
+
+        <div class="join-layout">
+            <section class="join-form-section" aria-labelledby="application-title">
+                <h2 id="application-title">Membership application</h2>
+                <p class="form-intro">Fields marked required must be completed before you submit.</p>
+                <form class="join-form" method="get" action="thankyou.html">
+                    <label>
+                        First name <span aria-hidden="true">*</span>
+                        <input type="text" name="firstName" title="Enter your first name." autocomplete="given-name" required>
+                    </label>
+                    <label>
+                        Last name <span aria-hidden="true">*</span>
+                        <input type="text" name="lastName" title="Enter your last name." autocomplete="family-name" required>
+                    </label>
+                    <label>
+                        Organizational title
+                        <input type="text" name="organizationTitle" title="Enter your title at the organization using at least seven letters, spaces, or hyphens." autocomplete="organization-title" pattern="[A-Za-z \-]{7,}">
+                    </label>
+                    <label>
+                        Email address <span aria-hidden="true">*</span>
+                        <input type="email" name="email" title="Enter a valid email address." autocomplete="email" placeholder="name@example.com" required>
+                    </label>
+                    <label>
+                        Mobile phone number <span aria-hidden="true">*</span>
+                        <input type="tel" name="phone" title="Enter your mobile phone number." autocomplete="tel" required>
+                    </label>
+                    <label>
+                        Business or organization name <span aria-hidden="true">*</span>
+                        <input type="text" name="organization" title="Enter your business or organization's name." autocomplete="organization" required>
+                    </label>
+                    <label>
+                        Membership level <span aria-hidden="true">*</span>
+                        <select name="membership" title="Choose a membership level." required>
+                            <option value="" selected disabled>Select a membership level</option>
+                            <option value="np">NP Membership</option>
+                            <option value="bronze">Bronze Membership</option>
+                            <option value="silver">Silver Membership</option>
+                            <option value="gold">Gold Membership</option>
+                        </select>
+                    </label>
+                    <label>
+                        Business or organization description
+                        <textarea name="description" title="Describe your business or organization." rows="5"></textarea>
+                    </label>
+                    <label class="visually-hidden">
+                        Form submission timestamp
+                        <input type="hidden" name="timestamp" id="timestamp">
+                    </label>
+                    <input class="join-submit" type="submit" value="Send membership application">
+                </form>
+            </section>
+
+            <section class="membership-section" aria-labelledby="membership-title">
+                <h2 id="membership-title">Choose your membership</h2>
+                <p class="membership-intro">Explore the benefits included at each level.</p>
+                <div class="membership-cards">
+                    <article class="membership-card membership-np">
+                        <h3>NP Membership</h3>
+                        <p>No fee</p>
+                        <a href="#np-benefits">View NP benefits</a>
+                    </article>
+                    <article class="membership-card membership-bronze">
+                        <h3>Bronze Membership</h3>
+                        <p>Entry-level annual dues</p>
+                        <a href="#bronze-benefits">View Bronze benefits</a>
+                    </article>
+                    <article class="membership-card membership-silver">
+                        <h3>Silver Membership</h3>
+                        <p>Mid-tier annual dues</p>
+                        <a href="#silver-benefits">View Silver benefits</a>
+                    </article>
+                    <article class="membership-card membership-gold">
+                        <h3>Gold Membership</h3>
+                        <p>Premium annual dues</p>
+                        <a href="#gold-benefits">View Gold benefits</a>
+                    </article>
+                </div>
+            </section>
+        </div>
+
+        <dialog class="membership-dialog" id="np-benefits" aria-labelledby="np-dialog-title">
+            <div class="dialog-content">
+                <form method="dialog"><button class="dialog-close" aria-label="Close NP Membership benefits">Close</button></form>
+                <p class="eyebrow">No fee</p>
+                <h2 id="np-dialog-title">NP Membership benefits</h2>
+                <p>Designed for nonprofit organizations building a stronger community.</p>
+                <ul>
+                    <li>Access to chamber networking events</li>
+                    <li>Member training and business resources</li>
+                    <li>Community program and event listings</li>
+                </ul>
+            </div>
+        </dialog>
+        <dialog class="membership-dialog" id="bronze-benefits" aria-labelledby="bronze-dialog-title">
+            <div class="dialog-content">
+                <form method="dialog"><button class="dialog-close" aria-label="Close Bronze Membership benefits">Close</button></form>
+                <p class="eyebrow">Entry-level annual dues</p>
+                <h2 id="bronze-dialog-title">Bronze Membership benefits</h2>
+                <p>Get connected and build a strong foundation for your organization.</p>
+                <ul>
+                    <li>All NP-level community and networking benefits</li>
+                    <li>Member directory listing</li>
+                    <li>Discounted admission to chamber events</li>
+                </ul>
+            </div>
+        </dialog>
+        <dialog class="membership-dialog" id="silver-benefits" aria-labelledby="silver-dialog-title">
+            <div class="dialog-content">
+                <form method="dialog"><button class="dialog-close" aria-label="Close Silver Membership benefits">Close</button></form>
+                <p class="eyebrow">Mid-tier annual dues</p>
+                <h2 id="silver-dialog-title">Silver Membership benefits</h2>
+                <p>Grow your visibility and get more ways to connect with local customers.</p>
+                <ul>
+                    <li>All Bronze-level benefits</li>
+                    <li>Priority placement in the member directory</li>
+                    <li>One business spotlight on the chamber home page</li>
+                    <li>Additional discounts on training and events</li>
+                </ul>
+            </div>
+        </dialog>
+        <dialog class="membership-dialog" id="gold-benefits" aria-labelledby="gold-dialog-title">
+            <div class="dialog-content">
+                <form method="dialog"><button class="dialog-close" aria-label="Close Gold Membership benefits">Close</button></form>
+                <p class="eyebrow">Premium annual dues</p>
+                <h2 id="gold-dialog-title">Gold Membership benefits</h2>
+                <p>Make the most of your membership with premium promotion and access.</p>
+                <ul>
+                    <li>All Silver-level benefits</li>
+                    <li>Featured business spotlight placement</li>
+                    <li>Complimentary access to select chamber events</li>
+                    <li>Priority access to advanced training and sponsorship opportunities</li>
+                </ul>
+            </div>
+        </dialog>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-contact">
+            <a class="footer-brand" href="index.html">Benin City Chamber of Commerce</a>
+            <address>
+                12 Airport Road, Oka, Benin City, Edo State, Nigeria<br>
+                <a href="mailto:info@benincitychamber.example">info@benincitychamber.example</a><br>
+                <a href="tel:+2348021234567">+234 802 123 4567</a>
+            </address>
+        </div>
+        <div class="footer-development">
+            <p>© <span id="current-year"></span> Benin City Chamber of Commerce</p>
+            <p>Dennison Ehidiamhen Iyere <span aria-hidden="true">|</span> WDD 231</p>
+            <p>Last modified: <span id="last-modified"></span></p>
+        </div>
+    </footer>
+</body>
+</html>
