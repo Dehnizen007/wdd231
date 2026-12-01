@@ -1014,6 +1014,196 @@ h1 {
     background: var(--gold);
 }
 
+.visit-message {
+    margin: -0.5rem 0 2rem;
+    padding: 0.9rem 1rem;
+    border-left: 4px solid var(--green);
+    color: var(--forest);
+    background: var(--gold-light);
+    font-weight: 650;
+}
+
+.community-snapshot {
+    margin-bottom: 2.5rem;
+    padding: 1.25rem;
+    border: 1px solid var(--line);
+    background: var(--gold-light);
+}
+
+.community-snapshot .section-heading {
+    margin-bottom: 1rem;
+}
+
+.community-facts {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.community-facts article {
+    padding: 0.8rem;
+    border-left: 3px solid var(--green);
+    background: var(--white);
+}
+
+.community-facts h3 {
+    color: var(--forest);
+    font-size: 0.95rem;
+}
+
+.community-facts p {
+    margin-top: 0.2rem;
+    color: var(--muted);
+    font-size: 0.88rem;
+}
+
+.community-source {
+    margin-top: 0.8rem;
+    color: var(--muted);
+    font-size: 0.78rem;
+}
+
+.discover-section .section-heading {
+    margin-bottom: 1.25rem;
+}
+
+.discover-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+        "museum"
+        "palace"
+        "igun"
+        "moat"
+        "ogba"
+        "uniben"
+        "emotan"
+        "stadium";
+    gap: 1rem;
+}
+
+.attraction-museum {
+    grid-area: museum;
+}
+
+.attraction-palace {
+    grid-area: palace;
+}
+
+.attraction-igun {
+    grid-area: igun;
+}
+
+.attraction-moat {
+    grid-area: moat;
+}
+
+.attraction-ogba {
+    grid-area: ogba;
+}
+
+.attraction-uniben {
+    grid-area: uniben;
+}
+
+.attraction-emotan {
+    grid-area: emotan;
+}
+
+.attraction-stadium {
+    grid-area: stadium;
+}
+
+.attraction-card {
+    display: grid;
+    min-width: 0;
+    grid-template-areas:
+        "title"
+        "photo"
+        "address"
+        "description"
+        "button"
+        "details";
+    align-content: start;
+    gap: 0.6rem;
+    padding: 1rem;
+    border: 1px solid var(--line);
+    background: var(--white);
+    box-shadow: 0 4px 10px rgb(0 0 0 / 10%);
+}
+
+.attraction-card h2 {
+    grid-area: title;
+    color: var(--forest-deep);
+    font-size: 1.15rem;
+    line-height: 1.25;
+}
+
+.attraction-card figure {
+    grid-area: photo;
+    overflow: hidden;
+    background: var(--gold-light);
+}
+
+.attraction-card figure img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.attraction-card figcaption {
+    padding: 0.35rem 0.5rem;
+    color: var(--muted);
+    font-size: 0.72rem;
+    line-height: 1.35;
+}
+
+.attraction-card address {
+    grid-area: address;
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-style: normal;
+}
+
+.attraction-description,
+.attraction-details {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.attraction-description {
+    grid-area: description;
+}
+
+.attraction-details {
+    grid-area: details;
+    padding-top: 0.55rem;
+    border-top: 1px solid var(--line);
+}
+
+.attraction-more {
+    grid-area: button;
+    justify-self: start;
+    min-height: 42px;
+    padding: 0.55rem 0.85rem;
+    border: 1px solid var(--forest);
+    border-radius: 0.25rem;
+    color: var(--white);
+    background: var(--forest);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.attraction-more:hover,
+.attraction-more[aria-expanded="true"] {
+    color: var(--forest);
+    background: var(--gold-light);
+}
+
+.attraction-more:focus-visible {
+    outline: 3px solid var(--green);
+    outline-offset: 3px;
+}
+
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;

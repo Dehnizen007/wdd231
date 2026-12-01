@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the heritage, culture, and attractions of Benin City, Edo State, with the Benin City Chamber of Commerce.">
+    <meta name="author" content="Dennison Ehidiamhen Iyere">
+    <meta name="theme-color" content="#202020">
+    <meta property="og:title" content="Discover Benin City | Benin City Chamber of Commerce">
+    <meta property="og:description" content="Discover the heritage, culture, and places of interest in Benin City.">
+    <meta property="og:image" content="https://dehnizen007.github.io/wdd231/chamber/images/social-card.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="https://dehnizen007.github.io/wdd231/chamber/discover.html">
+    <meta property="og:type" content="website">
+    <title>Discover Benin City | Benin City Chamber of Commerce</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/reset.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/discover.js" type="module"></script>
+    <script src="scripts/footer.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Benin City Chamber of Commerce home">
+            <img src="images/chamber-logo.svg" alt="" width="56" height="56">
+            <span class="brand-name">Benin City <span>Chamber of Commerce</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+            <span class="menu-icon" aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="discover.html" aria-current="page">Discover</a></li>
+                <li><a href="directory.html">Directory</a></li>
+                <li><a href="join.html">Join</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-content discover-page" id="main-content">
+        <section class="page-intro" aria-labelledby="page-title">
+            <p class="eyebrow">Explore Edo State</p>
+            <h1 id="page-title">Discover Benin City</h1>
+            <p>Start around Ring Road: the National Museum and Emotan Statue are both near the city center. Igun Street offers a look at Benin's casting tradition, while Ogba Zoo and the University of Benin show other sides of the city.</p>
+        </section>
+
+        <p class="visit-message" id="visit-message" aria-live="polite"></p>
+
+        <section class="community-snapshot" aria-labelledby="snapshot-title">
+            <div class="section-heading">
+                <p class="eyebrow">A little context</p>
+                <h2 id="snapshot-title">Benin City at a glance</h2>
+            </div>
+            <div class="community-facts">
+                <article>
+                    <h3>State capital</h3>
+                    <p>Benin City is the capital of Edo State.</p>
+                </article>
+                <article>
+                    <h3>City population</h3>
+                    <p><strong>762,719</strong> recorded in the 1991 urban census.</p>
+                </article>
+                <article>
+                    <h3>Edo State population</h3>
+                    <p><strong>4,777,000</strong> projected for 2022 across the state.</p>
+                </article>
+            </div>
+            <p class="community-source">Population figures: <a href="https://www.citypopulation.de/en/nigeria/cities/" target="_blank" rel="noopener noreferrer">City Population's Nigeria tables</a>. The source notes that newer city-level figures are not available; the state figure is a projection, not a city count.</p>
+        </section>
+
+        <section class="discover-section" aria-labelledby="places-title">
+            <div class="section-heading">
+                <p class="eyebrow">Eight local stops</p>
+                <h2 id="places-title">Places of interest</h2>
+                <p>Addresses and short notes are included to help you plan a visit. Check access details locally before travelling.</p>
+            </div>
+            <div class="discover-grid" id="discover-grid" aria-live="polite" aria-busy="true"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-contact">
+            <a class="footer-brand" href="index.html">Benin City Chamber of Commerce</a>
+            <address>
+                12 Airport Road, Oka, Benin City, Edo State, Nigeria<br>
+                <a href="mailto:info@benincitychamber.example">info@benincitychamber.example</a><br>
+                <a href="tel:+2348021234567">+234 802 123 4567</a>
+            </address>
+        </div>
+        <div class="footer-development">
+            <p>© <span id="current-year"></span> Benin City Chamber of Commerce</p>
+            <p>Dennison Ehidiamhen Iyere <span aria-hidden="true">|</span> WDD 231</p>
+            <p>Last modified: <span id="last-modified"></span></p>
+        </div>
+    </footer>
+</body>
+</html>

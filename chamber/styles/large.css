@@ -165,3 +165,60 @@
         gap: 1rem;
     }
 }
+
+@media (min-width: 641px) {
+    .community-facts {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .discover-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-areas:
+            "museum museum moat"
+            "museum museum palace"
+            "igun ogba ogba"
+            "uniben ogba ogba"
+            "uniben emotan stadium"
+            "uniben emotan stadium";
+        gap: 1.1rem;
+    }
+
+    .attraction-card {
+        padding: 1.1rem;
+    }
+
+    .attraction-card h2 {
+        font-size: 1.2rem;
+    }
+}
+
+@media (min-width: 1025px) {
+    .discover-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-template-areas:
+            "museum museum moat moat"
+            "museum museum palace igun"
+            "ogba uniben uniben igun"
+            "ogba emotan stadium stadium";
+        gap: 1.2rem;
+    }
+
+    .attraction-card {
+        padding: 1.25rem;
+    }
+
+    .attraction-card h2 {
+        font-size: 1.25rem;
+    }
+}
+
+@media (min-width: 641px) and (hover: hover) and (pointer: fine) {
+    .attraction-card figure img {
+        transition: filter 180ms ease, transform 180ms ease;
+    }
+
+    .attraction-card figure:hover img {
+        filter: saturate(1.2) contrast(1.05);
+        transform: scale(1.04);
+    }
+}
