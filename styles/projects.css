@@ -743,12 +743,53 @@ h2 em {
 
 .about {
     display: grid;
-    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    grid-template-columns: minmax(0, 0.8fr) minmax(190px, 0.75fr) minmax(0, 1.4fr);
     gap: clamp(2rem, 8vw, 7rem);
+    align-items: center;
 }
 
 .about-heading h2 {
     max-width: 14rem;
+}
+
+.about-portrait {
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+    aspect-ratio: 4 / 5;
+    border: 1px solid var(--line);
+    border-radius: 0.9rem;
+    background: var(--panel);
+    box-shadow: 0 14px 34px rgb(0 0 0 / 24%);
+}
+
+.about-portrait img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.about-portrait figcaption {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: grid;
+    gap: 0.15rem;
+    padding: 2rem 0.85rem 0.8rem;
+    background: linear-gradient(transparent, rgb(16 10 8 / 92%));
+}
+
+.about-portrait figcaption strong {
+    color: var(--white);
+    font-size: 0.78rem;
+}
+
+.about-portrait figcaption span {
+    color: #e0cec1;
+    font-size: 0.65rem;
 }
 
 .about-copy {
@@ -1124,7 +1165,17 @@ dialog::backdrop {
     }
 
     .about {
+        grid-template-columns: minmax(0, 0.8fr) minmax(220px, 1fr);
         gap: 2.5rem;
+    }
+
+    .about-portrait {
+        grid-column: 2;
+        grid-row: 1 / 3;
+    }
+
+    .about-copy {
+        grid-column: 1;
     }
 }
 
@@ -1184,6 +1235,16 @@ dialog::backdrop {
     .about {
         grid-template-columns: 1fr;
         gap: 1.5rem;
+    }
+
+    .about-portrait,
+    .about-copy {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .about-portrait {
+        width: min(100%, 360px);
     }
 
     .about-heading h2 {
