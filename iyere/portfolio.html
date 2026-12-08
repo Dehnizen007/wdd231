@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse brand identity, logo, event, wedding, and print design work by Iyere Design Studio.">
+    <meta name="author" content="Iyere Design Studio">
+    <title>Portfolio | Iyere Design Studio</title>
+    <link rel="icon" href="../images/site-logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../styles/projects.css">
+    <script src="../scripts/site.js" defer></script>
+    <script type="module" src="../scripts/portfolio.js"></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header" id="home">
+        <a class="brand" href="index.html" aria-label="Iyere Design Studio home">
+            <span class="brand-mark" aria-hidden="true">I</span>
+            <span class="brand-name">IYERE <span>DESIGN STUDIO</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+            <span class="menu-icon" aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="index.html#about">Studio</a></li>
+                <li><button class="nav-cta" type="button" data-open-inquiry>Start a project <span aria-hidden="true">↗</span></button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="portfolio section-wrap section-block" aria-labelledby="portfolio-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Selected work <span class="eyebrow-rule" aria-hidden="true"></span> Client projects</p>
+                    <h2 id="portfolio-title">Ideas, made <em>visible.</em></h2>
+                </div>
+                <p>A selection of completed client work across brand identity, event design, and print campaigns.</p>
+            </div>
+            <div class="gallery-toolbar">
+                <p class="gallery-label">Browse by discipline</p>
+                <div class="gallery-filters" role="group" aria-label="Filter projects">
+                    <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All work <span id="all-count">06</span></button>
+                    <button class="filter-button" type="button" data-filter="logos" aria-pressed="false">Logos</button>
+                    <button class="filter-button" type="button" data-filter="identity" aria-pressed="false">Brand identity</button>
+                    <button class="filter-button" type="button" data-filter="print" aria-pressed="false">Print &amp; marketing</button>
+                </div>
+            </div>
+            <p class="sr-only" id="gallery-status" aria-live="polite">Loading projects.</p>
+            <div class="project-grid" id="project-grid"></div>
+            <p class="portfolio-note">Client names and project artwork are presented as supplied for portfolio display.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="index.html" aria-label="Iyere Design Studio, back to home">
+            <span class="brand-mark" aria-hidden="true">I</span>
+            <span class="brand-name">IYERE <span>DESIGN STUDIO</span></span>
+        </a>
+        <p>Graphics designer · Benin City, Nigeria</p>
+        <p>&copy; <span id="current-year"></span> Iyere Design Studio</p>
+    </footer>
+
+    <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-project-title">
+        <div class="dialog-shell">
+            <button class="dialog-close" type="button" data-close-dialog aria-label="Close project details">×</button>
+            <div class="dialog-art" id="dialog-project-gallery"></div>
+            <div class="dialog-copy">
+                <p class="eyebrow" id="dialog-project-client"></p>
+                <h2 id="dialog-project-title"></h2>
+                <p id="dialog-project-scope"></p>
+                <button class="text-button" type="button" data-close-dialog>Back to projects <span aria-hidden="true">↗</span></button>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="inquiry-dialog" id="inquiry-dialog" aria-labelledby="inquiry-title">
+        <div class="inquiry-shell">
+            <button class="dialog-close" type="button" data-close-dialog aria-label="Close project inquiry">×</button>
+            <div class="inquiry-intro">
+                <p class="eyebrow">A few details to get us started</p>
+                <h2 id="inquiry-title">Tell me about your <em>project.</em></h2>
+                <p>Complete the inquiry and save a preview in this browser.</p>
+            </div>
+            <form class="inquiry-form" id="inquiry-form" action="thankyou.html" method="get">
+                <div class="form-grid">
+                    <label class="form-field">Your name <span aria-hidden="true">*</span>
+                        <input name="name" autocomplete="name" required>
+                    </label>
+                    <label class="form-field">Email address <span aria-hidden="true">*</span>
+                        <input name="email" type="email" autocomplete="email" required>
+                    </label>
+                    <label class="form-field">Business or organization
+                        <input name="business" autocomplete="organization">
+                    </label>
+                    <label class="form-field">Service you're interested in <span aria-hidden="true">*</span>
+                        <select name="service" id="inquiry-service" required>
+                            <option value="">Choose a service</option>
+                            <option value="Logo Essentials">Logo Essentials</option>
+                            <option value="Identity System">Identity System</option>
+                            <option value="Print &amp; Campaign">Print &amp; Campaign</option>
+                            <option value="Custom project">Something else</option>
+                        </select>
+                    </label>
+                    <label class="form-field">Estimated budget
+                        <select name="budget">
+                            <option value="">Choose a range</option>
+                            <option>Under &#8358;100,000</option>
+                            <option>&#8358;100,000–&#8358;250,000</option>
+                            <option>&#8358;250,000–&#8358;500,000</option>
+                            <option>Above &#8358;500,000</option>
+                            <option>I'd like guidance</option>
+                        </select>
+                    </label>
+                    <label class="form-field">Ideal timeline
+                        <select name="timeline">
+                            <option value="">Choose a timeline</option>
+                            <option>Within 2 weeks</option>
+                            <option>Within a month</option>
+                            <option>1–3 months</option>
+                            <option>Flexible</option>
+                        </select>
+                    </label>
+                    <label class="form-field form-field-wide">Tell me a little about the project <span aria-hidden="true">*</span>
+                        <textarea name="details" rows="4" required placeholder="What are you creating, who is it for, and what would success look like?"></textarea>
+                    </label>
+                </div>
+                <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                <button class="button button-primary form-submit" type="submit">Save inquiry preview <span aria-hidden="true">↗</span></button>
+            </form>
+        </div>
+    </dialog>
+</body>
+</html>

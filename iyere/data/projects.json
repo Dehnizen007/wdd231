@@ -1,0 +1,152 @@
+[
+  {
+    "title": "Tehila Staffing Agency",
+    "category": "identity",
+    "categoryLabel": "Brand identity",
+    "client": "Brand identity and campaign design",
+    "images": ["../images/iyere/portfolio/tehila-staffing-poster.webp", "../images/iyere/portfolio/tehila-staffing-logo.webp"],
+    "alts": ["Tehila Staffing Agency vertical logo artwork", "Tehila Staffing Agency horizontal logo and slogan"],
+    "scope": "A staffing-agency identity presentation with a custom monogram, serif wordmark, and matching promotional artwork.",
+    "featured": true
+  },
+  {
+    "title": "Beyond the Classroom",
+    "category": "print",
+    "categoryLabel": "Campaign design",
+    "client": "Girls' empowerment programme · Lokoja edition",
+    "images": ["../images/iyere/portfolio/beyond-classroom.webp"],
+    "alts": ["Beyond the Classroom girls' empowerment flyer"],
+    "scope": "Programme flyer bringing menstrual health education, entrepreneurship, practical skills, and personal development together.",
+    "featured": false
+  },
+  {
+    "title": "Freedom Jubilee",
+    "category": "print",
+    "categoryLabel": "Event poster",
+    "client": "Deeper Life Bible Church · Benin East Region",
+    "images": ["../images/iyere/portfolio/deeper-life-poster.webp"],
+    "alts": ["Freedom Jubilee church event poster"],
+    "scope": "Church event poster featuring the Freedom Jubilee theme, programme highlights, date, time, and venue.",
+    "featured": false
+  },
+  {
+    "title": "Precious & Collins",
+    "category": "print",
+    "categoryLabel": "Wedding design",
+    "client": "Wedding announcement and portrait designs",
+    "images": ["../images/iyere/portfolio/precious-collins-dark.webp", "../images/iyere/portfolio/precious-collins-gold.webp"],
+    "alts": ["Precious and Collins wedding design with a dark green background", "Precious and Collins wedding design with a gold background"],
+    "scope": "A coordinated wedding announcement set using couple portraits, decorative details, and contrasting color treatments.",
+    "featured": false
+  },
+  {
+    "title": "Mama P Street Food",
+    "category": "print",
+    "categoryLabel": "Print & marketing",
+    "client": "Food and local business promotion",
+    "images": ["../images/iyere/portfolio/mama-p-banner.webp"],
+    "alts": ["Mama P Street Food promotional menu banner"],
+    "scope": "Promotional food banner featuring the menu, ordering callout, location, and additional services.",
+    "featured": false
+  },
+  {
+    "title": "Keselle Studio",
+    "category": "logos",
+    "categoryLabel": "Logo design",
+    "client": "Logo design · light and dark applications",
+    "images": ["../images/iyere/portfolio/keselle-studio-dark.webp", "../images/iyere/portfolio/keselle-studio-light.webp"],
+    "alts": ["Keselle Studio gold and teal logo on black", "Keselle Studio green logo on white"],
+    "scope": "A gemstone-inspired studio mark presented in dark and light logo applications.",
+    "featured": false
+  },
+  {
+    "title": "Brand Launch Campaign",
+    "category": "identity",
+    "categoryLabel": "Brand identity",
+    "client": "Local business campaign",
+    "images": ["../images/iyere/portfolio/mama-p-banner.webp"],
+    "alts": ["Local business brand campaign banner"],
+    "scope": "A compact visual identity and campaign package for a local launch.",
+    "featured": false
+  },
+  {
+    "title": "Church Anniversary",
+    "category": "print",
+    "categoryLabel": "Event poster",
+    "client": "Church event promotion",
+    "images": ["../images/iyere/portfolio/deeper-life-poster.webp"],
+    "alts": ["Church anniversary promotional poster"],
+    "scope": "A high-contrast event poster with clear date, venue, and programme hierarchy.",
+    "featured": false
+  },
+  {
+    "title": "Staffing Social Kit",
+    "category": "identity",
+    "categoryLabel": "Brand identity",
+    "client": "Tehila Staffing Agency",
+    "images": ["../images/iyere/portfolio/tehila-staffing-logo.webp"],
+    "alts": ["Staffing agency logo social application"],
+    "scope": "Coordinated logo applications for digital and social media recruitment campaigns.",
+    "featured": false
+  },
+  {
+    "title": "Empowerment Workshop",
+    "category": "print",
+    "categoryLabel": "Campaign design",
+    "client": "Community education programme",
+    "images": ["../images/iyere/portfolio/beyond-classroom.webp"],
+    "alts": ["Community empowerment workshop flyer"],
+    "scope": "An informational flyer designed for community education and workshop registration.",
+    "featured": false
+  },
+  {
+    "title": "Golden Union",
+    "category": "print",
+    "categoryLabel": "Wedding design",
+    "client": "Precious & Collins",
+    "images": ["../images/iyere/portfolio/precious-collins-gold.webp"],
+    "alts": ["Gold wedding announcement design"],
+    "scope": "A warm wedding invitation application with coordinated portrait presentation.",
+    "featured": false
+  },
+  {
+    "title": "Green Union",
+    "category": "print",
+    "categoryLabel": "Wedding design",
+    "client": "Precious & Collins",
+    "images": ["../images/iyere/portfolio/precious-collins-dark.webp"],
+    "alts": ["Dark green wedding announcement design"],
+    "scope": "A formal wedding announcement design using deep green and restrained decorative details.",
+    "featured": false
+  },
+  {
+    "title": "Restaurant Menu Card",
+    "category": "print",
+    "categoryLabel": "Print & marketing",
+    "client": "Mama P Street Food",
+    "images": ["../images/iyere/portfolio/mama-p-banner.webp"],
+    "alts": ["Restaurant menu and promotional card"],
+    "scope": "A menu-focused print layout for fast recognition and in-store promotion.",
+    "featured": false
+  },
+  {
+    "title": "Gemstone Brand Mark",
+    "category": "logos",
+    "categoryLabel": "Logo design",
+    "client": "Keselle Studio",
+    "images": ["../images/iyere/portfolio/keselle-studio-light.webp"],
+    "alts": ["Gemstone-inspired Keselle Studio logo"],
+    "scope": "A flexible logotype and gemstone mark for light background applications.",
+    "featured": false
+  },
+  {
+    "title": "Midnight Brand Mark",
+    "category": "logos",
+    "categoryLabel": "Logo design",
+    "client": "Keselle Studio",
+    "images": ["../images/iyere/portfolio/keselle-studio-dark.webp"],
+    "alts": ["Keselle Studio logo on a dark background"],
+    "scope": "A high-contrast reverse application of the Keselle Studio brand mark.",
+    "featured": false
+  }
+]
